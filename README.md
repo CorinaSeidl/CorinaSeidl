@@ -1,6 +1,6 @@
 # Corina Seidl
 
-**Technical Chief of Staff · AI-native BizOps · Hands-on systems builder**
+**Technical Chief of Staff · Business Operations · Hands-on systems builder**
 
 I build the business behind the breakthrough.
 
@@ -20,6 +20,13 @@ I work at the intersection of business strategy, product, and technical executio
 | Execution Control Plane | Durable workflow execution and recovery from persisted history | [Technical case study](https://github.com/CorinaSeidl/technical-portfolio/blob/main/execution-control-plane.md) |
 | TrueChoice Platform | Evidence review, approval, independent verification and release workflows | [Technical case study](https://github.com/CorinaSeidl/technical-portfolio/blob/main/platform.md) |
 | Domain Health API | TypeScript DNS diagnostics and OpenAPI contracts | [Public repository](https://github.com/CorinaSeidl/domain-health-api) |
+
+## WIP (Works in Progress)
+
+I build small XR and game prototypes outside of work. I enjoy figuring out how a player’s action changes the world and how they can undo it when they change their mind.
+
+**VR Temple · XR interaction prototype**  
+The public JavaScript sample parses commands and tests reversible state changes. [Explore the sample and tests](https://github.com/CorinaSeidl/technical-portfolio/tree/main/samples/vr-temple).
 
 ## How I work
 

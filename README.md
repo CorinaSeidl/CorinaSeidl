@@ -30,6 +30,7 @@ I work at the intersection of business strategy, product, and technical executio
 | Project | What it demonstrates | Explore |
 | --- | --- | --- |
 | Operations OS | Workflow orchestration, readiness checks, evidence-based completion, failure handling | [Code](https://github.com/CorinaSeidl/technical-portfolio/blob/main/samples/operations-os/scripts/operations_kernel.py) · [Tests](https://github.com/CorinaSeidl/technical-portfolio/blob/main/samples/operations-os/tests/test_operations_kernel.py) |
+| TrueChoice design-partner pilot | Partner discovery, source-linked records, and versioned access | [Case study](https://github.com/CorinaSeidl/technical-portfolio/blob/main/truechoice-design-partner.md) |
 | TrueChoice MCP | TypeScript agent tooling, structured search, source-attributed product data | [Public repository](https://github.com/CorinaSeidl/truechoice-mcp-demo) · [Integration test](https://github.com/CorinaSeidl/truechoice-mcp-demo/blob/main/src/demo.ts) |
 | TrueChoice Pipeline | Data lineage, versioned contracts, deterministic release and approval gates | [Architecture and replay](https://github.com/CorinaSeidl/technical-portfolio/blob/main/pipeline.md) |
 | Execution Control Plane | Durable workflow execution and recovery from persisted history | [Technical case study](https://github.com/CorinaSeidl/technical-portfolio/blob/main/execution-control-plane.md) |

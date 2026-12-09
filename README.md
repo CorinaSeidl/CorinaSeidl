@@ -8,6 +8,21 @@ I work at the intersection of business strategy, product, and technical executio
 
 [Portfolio website](https://corinaseidl.com) · [LinkedIn](https://www.linkedin.com/in/corina-seidl/) · [Technical portfolio](https://github.com/CorinaSeidl/technical-portfolio)
 
+## What I Do
+
+- **Run founder operations.** I’ve managed a $1M seed round, including the data room, cap table, and investor CRM, and built recruiting and onboarding workflows for a team that grew from 12 to 24.
+- **Build internal tools.** I built a PostgreSQL tagging pipeline that cut manual feedback review time by 85%. My Python Operations OS demo shows how I test a workflow’s success and failure paths.
+- **Build tools for AI agents.** I built a TypeScript MCP server that lets agents look up product evidence by SKU and search by category.
+
+## Tech I Use
+
+| Area | Tools |
+| --- | --- |
+| Programming and data | Python, SQL, PostgreSQL, TypeScript |
+| AI and automation | Model Context Protocol (MCP), n8n, OpenClaw, Cursor, Claude Code |
+| Web apps and APIs | Node.js, Next.js, Supabase, REST, OpenAPI |
+| Workflow and testing | Temporal, Playwright, GitHub Actions |
+
 ## Start here
 
 **[Try Operations OS in your browser](https://corinaseidl.com/operations-os-demo)** — explore a Python orchestration kernel, adjust synthetic inputs, and inspect the execution trace.
@@ -34,12 +49,6 @@ The public JavaScript sample parses commands and tests reversible state changes.
 - **Systems:** design workflows, data contracts, integration boundaries and operational controls.
 - **Execution:** implement prototypes and internal tools, automate repeatable work, test failure paths and document decisions.
 - **Verification:** distinguish working demonstrations, implementation evidence and production claims.
-
-## Technical toolkit
-
-**Languages and data:** TypeScript, Python, SQL, PostgreSQL  
-**Interfaces and infrastructure:** REST, OpenAPI, MCP, Node.js, Next.js, Supabase  
-**Orchestration and verification:** Temporal, Playwright, GitHub Actions
 
 See the [complete technical portfolio](https://github.com/CorinaSeidl/technical-portfolio) for architecture walkthroughs, runnable samples, tests and additional projects.
 
